@@ -11,7 +11,7 @@
 </head>
 
 <body class="container">
-    <!-- 1. Start of Navbar -->
+    <!-- 1. Start of Desktop Navbar -->
     <nav>
         <a href="#">
             <img class="logo" src="./assets/images/ic-logo.svg" alt="Colmar Academy Logo">
@@ -26,7 +26,16 @@
             <li><a href=""></a>Sign in</li>
         </ul>
     </nav>
-    <!-- End of Navbar -->
+    <!-- End of Desktop Navbar -->
+
+    <!-- 1.1 Start of Mobile Navbar -->
+    <nav id="nav-mobile">
+        <a href=""><img src="./assets/images/ic-logo.svg" alt=""></a>
+        <a href=""><img src="./assets/images/ic-on-campus.svg" alt=""></a>
+        <a href=""><img src="./assets/images/ic-online.svg" alt=""></a>
+        <a href=""><img src="./assets/images/ic-login.svg" alt=""></a>
+    </nav>
+    <!-- End of Mobile Navbar -->
 
     <!-- 2.  Start of header -->
     <header class="imgcontainer">
@@ -75,7 +84,8 @@
     <!-- 3.1. Start of events -->
     <section class="events">
         <div class="events-block">
-            <img src="./assets/images/information-orientation.jpg" alt="">
+            <img class="events-img-desktop" src="./assets/images/information-orientation.jpg" alt="">
+            <img class="events-img-mobile" src="./assets/images/information-orientation-mobile.jpg" alt="">
             <div class="events-text">
                 <h3>Orientation Date</h3>
                 <p>Tue 10/11 &amp; Wed 10/12: 8am - 3pm</p>
@@ -84,7 +94,8 @@
         </div>
 
         <div class="events-block">
-            <img src="./assets/images/information-campus.jpg" alt="">
+            <img class="events-img-desktop" src="./assets/images/information-campus.jpg" alt="">
+            <img class="events-img-mobile" src="./assets/images/information-campus-mobile.jpg" alt="">
             <div class="events-text">
                 <h3>Our Campus</h3>
                 <p>Lorem ipsum dolor sit amet.</p>
@@ -93,7 +104,8 @@
         </div>
 
         <div class="events-block">
-            <img src="./assets/images/information-guest-lecture.jpg" alt="">
+            <img class="events-img-desktop" src="./assets/images/information-guest-lecture.jpg" alt="">
+            <img class="events-img-mobile" src="./assets/images/information-guest-lecture-mobile.jpg" alt="">
             <div class="events-text">
                 <h3>Our Guest Lecture</h3>
                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing.</p>
@@ -108,36 +120,19 @@
 
     <!-- TODO -->
     <!-- 4. Start of learning -->
-    <section class="learning">        
+    <section class="learning">
         <!-- TODO Header -->
         <h1>Start Learning</h1>
-        <!-- TODO Learning blocks -->
-        <div class="learning-blocks">
+        <!-- TODO Learning container -->
+        <div class="learning-container">
             <!-- TODO Learning block 1 -->
-            <div>
+            <div class="learning-card">
                 <img src="" alt="">
                 <h3>Software engineering</h3>
-                <p></p>
-            </div>
-            <!-- TODO Learning block 2 -->
-            <div>
-                <img src="" alt="">
-                <h3></h3>
-                <p></p>
-            </div>
-            <!-- TODO Learning block 3 -->
-            <div>
-                <img src="" alt="">
-                <h3></h3>
-                <p></p>
-            </div>
-            <!-- TODO Learning block 4 -->
-            <div>
-                <img src="" alt="">
-                <h3></h3>
-                <p></p>
+                <p>COURSE</p>
             </div>
         </div>
+
     </section>
 
 

@@ -15,7 +15,7 @@ html {
 }
 
 /* TODO Set the root variables */
-:root{
+:root {
     --white: #fff;
     --main-link-color: #484848;
     /* --color-secondary: #aaa;
@@ -23,7 +23,7 @@ html {
     --color-quaternary: #e7e7e7;
     --color-quinary: #d8d8d8;
     --color-quaternary: #e7e7e7; */
-    
+
 }
 
 body {
@@ -45,6 +45,7 @@ a {
 
 /** Start of Desktop Section **/
 /** ************************ **/
+
 
 /* Set up the navbar for the desktop */
 nav {
@@ -157,17 +158,17 @@ footer {
     color: var(--main-link-color);
 }
 
-footer p{    
-    border: 1px solid green;    
+footer p {
+    border: 1px solid green;
 }
 
-footer ul{    
-    display: flex;    
-    list-style: none;    
-    border: 1px solid green;    
+footer ul {
+    display: flex;
+    list-style: none;
+    border: 1px solid green;
 }
 
-footer ul li{
+footer ul li {
     margin-right: 0.5rem;
 }
 
@@ -266,8 +267,12 @@ footer ul li{
 
 /* End of Events section */
 
-/* Hide events */
+/* Hide nav-mobile */
 
+#nav-mobile,
+.events-img-mobile {
+    display: none;
+}
 
 /** ********************** **/
 /** End of Desktop Section **/
@@ -279,7 +284,103 @@ footer ul li{
 /** *********************** **/
 
 /* if the width of screen is 640px and below (aka 40rem x 16px) */
-@media screen and (max-width: 40rem) {}
+@media screen and (max-width: 40rem) {
+
+    /* hide the desktop navigation  */
+    nav,
+    .practice,
+    .events-img-desktop,
+    footer>ul {
+        display: none;
+    }
+
+    #nav-mobile {
+        grid-column: full-start / full-end;
+        display: flex;
+        height: 4rem;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    header {
+        display: grid;
+        grid-column: full-start / full-end;
+    }
+
+    .imgcontainer {
+        padding: 0;
+    }
+
+    header>div {
+        display: block;
+        width: auto;
+        height: auto;
+        padding: 2rem 1rem;
+        border: 3px solid blue;
+    }
+
+    header>div>h1 {
+        padding-bottom: 2rem;
+    }
+
+    header>div>h2 {
+        padding-bottom: 1.5rem;
+    }
+
+    header>div>a {
+        font-size: large;
+        padding: 1rem 0;
+    }
+
+    .events {
+        display: grid;
+        grid-column: full-start / full-end;
+    }
+
+    .events .events-block {
+        display: flex;
+        flex-direction: column;
+        border: none;
+    }
+
+    .events .events-block:nth-child(2) {
+        padding-top: 3rem;
+    }
+
+    .events .events-block:last-child {
+        padding-top: 3rem;
+        background-color: var(--white);
+    }
+
+    .events .events-block .events-img-mobile {
+        display: block;
+        padding-bottom: 1.5rem;
+    }
+
+    .events>.events-block>.events-text {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .events>.events-block>.events-text>h3 {
+        padding-top: 1.5rem;
+        font-size: x-large;
+    }
+
+    footer {
+        font-size: small;
+        padding: 1.5rem 0 1rem 0.5rem;
+        align-items:center;
+
+    }
+
+    footer>p {
+        padding: 0;
+    }
+
+
+}
 
 /* *********************** */
 /** End of Mobile Section **/
