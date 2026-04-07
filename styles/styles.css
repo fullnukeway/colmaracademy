@@ -15,7 +15,7 @@ html {
 }
 
 /* TODO Set the root variables */
-:root{
+:root {
     --white: #fff;
     --main-link-color: #484848;
     /* --color-secondary: #aaa;
@@ -23,7 +23,7 @@ html {
     --color-quaternary: #e7e7e7;
     --color-quinary: #d8d8d8;
     --color-quaternary: #e7e7e7; */
-    
+
 }
 
 body {
@@ -157,17 +157,17 @@ footer {
     color: var(--main-link-color);
 }
 
-footer p{    
-    border: 1px solid green;    
+footer p {
+    border: 1px solid green;
 }
 
-footer ul{    
-    display: flex;    
-    list-style: none;    
-    border: 1px solid green;    
+footer ul {
+    display: flex;
+    list-style: none;
+    border: 1px solid green;
 }
 
-footer ul li{
+footer ul li {
     margin-right: 0.5rem;
 }
 
@@ -268,6 +268,34 @@ footer ul li{
 
 /* Hide events */
 
+/* Start of Learning section */
+.learning {
+    display: flex;
+    flex-direction: column;
+    grid-column: full-start / full-end;
+    background-color: #e7e7e7;
+    padding: 2rem;
+    border: 1px solid blue;
+}
+
+.learning h1 {
+    display: flex;    
+    border: 1px solid green;
+    justify-content: center;
+}
+
+.learning .learning-section {
+    display: grid;
+    grid-column: full-start / full-end;
+    padding: 2rem 0;
+    border: 1px solid green;
+}
+
+.learning .learning-section .learning-block {
+    border: 1px solid black;
+}
+
+/* End of Learning section */
 
 /** ********************** **/
 /** End of Desktop Section **/
