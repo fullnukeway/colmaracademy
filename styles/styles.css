@@ -1,32 +1,272 @@
-/* TODO */
-
 /* Reset CSS */
 /* Universal selector (*) targets every element (regardless tag, class, ID) */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    /* outline: 1px dashed black; */
+}
 
-/* TODO */
+html {
+    font-size: 16px;
+    /* 16 px used == 1rem */
+    box-sizing: border-box;
+}
+
+/* TODO Set the root variables */
+:root{
+    --white: #fff;
+    --main-link-color: #484848;
+    /* --color-secondary: #aaa;
+    --color-tertiary: #3434c6;
+    --color-quaternary: #e7e7e7;
+    --color-quinary: #d8d8d8;
+    --color-quaternary: #e7e7e7; */
+    
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--white);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: [full-start] 0.6fr [center-end center-start] 0.4fr [full-end];
+    grid-template-rows: repeat(6, min-content);
+}
+
 
 /** Start of Desktop Section **/
 /** ************************ **/
 
 /* Set up the navbar for the desktop */
-
-
-/* Set up logo styles */
-
+nav {
+    grid-column: full-start / full-end;
+    display: flex;
+    background-color: var(--white);
+    justify-content: space-between;
+    height: 4rem;
+}
 
 /* Set up navigation links' styles */
+nav ul {
+    display: flex;
+    list-style: none;
+}
 
+nav ul li {
+    align-content: center;
+    padding-right: 1rem;
+}
+
+nav ul li:last-child {
+    padding-right: 1.5rem;
+}
+
+nav ul li a {
+    font-size: 0.75rem;
+}
+
+nav>a {
+    display: flex;
+    align-items: center;
+}
+
+/* Set up logo styles */
+.logo {
+    height: 3rem;
+    margin-left: 1.5rem;
+}
+
+nav a span {
+    text-transform: uppercase;
+    line-height: 2rem;
+}
+
+nav a span:first-of-type {
+    font-weight: bold;
+    color: var(--main-link-color);
+}
+
+nav a span:last-of-type {
+    font-weight: lighter;
+    color: #aaa;
+}
+
+/* TODO create hover effects */
 
 /* Set up header area */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #d8d8d8;
+}
 
+.imgcontainer {
+    padding: 2rem 1.5rem;
+}
+
+header>img {
+    width: 100%;
+    height: auto;
+}
+
+header>div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 18rem;
+    padding-right: 2rem;
+}
+
+header>div>h1 {
+    font-size: xx-large;
+}
+
+header>div>h2 {
+    font-size: large;
+}
+
+header>div>a {
+    display: block;
+    width: 100%;
+    background-color: var(--main-link-color);
+    color: var(--white);
+    text-align: center;
+    padding: 0.5rem 0;
+}
+
+footer {
+    grid-column: full-start / full-end;
+    display: flex;
+    justify-content: space-between;
+    align-items: top;
+    border-top: 1px solid #e7e7e7;
+    padding: 1rem 1.5rem 2rem;
+    min-height: 3rem;
+    font-size: x-small;
+    font-weight: lighter;
+    color: var(--main-link-color);
+}
+
+footer p{    
+    border: 1px solid green;    
+}
+
+footer ul{    
+    display: flex;    
+    list-style: none;    
+    border: 1px solid green;    
+}
+
+footer ul li{
+    margin-right: 0.5rem;
+}
 
 /* hover effect for call to action link */
-
+/* TODO hover effect for the cta button */
 
 /* Set up practice section */
+.practice {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.practice>.imgcontainer>img {
+    max-width: 100%;
+    height: auto;
+}
+
+.practice>.practice-text {
+    padding: 0 1.5rem;
+}
+
+.practice>.practice-text>h1 {
+    font-size: xx-large;
+    padding-bottom: 1.5rem;
+}
+
+.practice>.practice-text>p {
+    font-size: small;
+    font-weight: lighter;
+}
+
+.practice>.practice-text>p>span {
+    display: block;
+    margin: 2rem 0;
+}
 
 
-/* Hide events mobile */
+/* Set up Events section */
+.events {
+    display: grid;
+    grid-template-rows: repeat(3, min-content);
+    border-left: 1px solid #d8d8d8;
+}
+
+.events .events-block {
+    display: grid;
+    grid-template-columns: 0.35fr 0.65fr;
+    align-items: center;
+    border-bottom: 3px solid #e7e7e7;
+    padding: 1rem;
+}
+
+.events .events-block:first-child {
+    margin-top: 1rem;
+}
+
+.events .events-block:last-child {
+    background-color: #d8d8d8;
+}
+
+.events img {
+    width: 100%;
+    height: auto;
+}
+
+.events .events-text {
+    margin-left: 1rem;
+    height: 100%;
+    align-content: center;
+}
+
+.events .events-text h3 {
+    display: block;
+    /* This will ensure that the h3 takes up its own line */
+    font-size: large;
+    border: 1px solid green;
+}
+
+.events .events-text p {
+    display: block;
+    font-size: small;
+    font-weight: lighter;
+    padding: 0.5rem 0;
+    line-height: 1.5rem;
+    border: 1px solid green;
+}
+
+.events .events-text a {
+    display: block;
+    font-size: small;
+    color: #3434c6;
+    text-decoration: none;
+    border: 1px solid green;
+}
+
+/* End of Events section */
+
+/* Hide events */
 
 
 /** ********************** **/
@@ -39,10 +279,7 @@
 /** *********************** **/
 
 /* if the width of screen is 640px and below (aka 40rem x 16px) */
-@media screen and (max-width: 40rem ) {
-    
-
-}
+@media screen and (max-width: 40rem) {}
 
 /* *********************** */
 /** End of Mobile Section **/
