@@ -14,16 +14,14 @@ html {
     box-sizing: border-box;
 }
 
-/* TODO Set the root variables */
 :root {
     --white: #fff;
     --main-link-color: #484848;
-    /* --color-secondary: #aaa;
-    --color-tertiary: #3434c6;
-    --color-quaternary: #e7e7e7;
-    --color-quinary: #d8d8d8;
-    --color-quaternary: #e7e7e7; */
-
+    --color-light-gray: #e7e7e7;
+    --color-mid-gray: #d0d0d0;
+    --color-muted: #aaa;
+    --color-link: #3434c6;
+    --color-text-light: grey;
 }
 
 body {
@@ -39,8 +37,7 @@ a {
 .container {
     display: grid;
     grid-template-columns: [full-start] 0.6fr [center-end center-start] 0.4fr [full-end];
-    grid-template-rows: repeat(6, min-content);
-}
+ }
 
 
 /** Start of Desktop Section **/
@@ -98,7 +95,7 @@ nav a span:first-of-type {
 
 nav a span:last-of-type {
     font-weight: lighter;
-    color: #aaa;
+    color: var(--color-muted);
 }
 
 /* TODO create hover effects */
@@ -108,7 +105,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #d8d8d8;
+    background-color: var(--color-mid-gray);
 }
 
 .imgcontainer {
@@ -124,19 +121,23 @@ header>div {
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
-    height: 18rem;
-    padding-right: 2rem;
+    height: 14rem;
+    padding-right: 5rem;
 }
 
 header>div>h1 {
-    font-size: xx-large;
+    font-size: 1.5rem;
+    font-weight: 1000;
+    color: var(--main-link-color);
 }
 
 header>div>h2 {
-    font-size: large;
+    font-size: medium;
+    color: var(--main-link-color);
 }
 
 header>div>a {
+    font-size: smaller;
     display: block;
     width: 100%;
     background-color: var(--main-link-color);
@@ -149,8 +150,8 @@ footer {
     grid-column: full-start / full-end;
     display: flex;
     justify-content: space-between;
-    align-items: top;
-    border-top: 1px solid #e7e7e7;
+    align-items: flex-start;
+    border-top: 1px solid var(--color-light-gray);
     padding: 1rem 1.5rem 2rem;
     min-height: 3rem;
     font-size: x-small;
@@ -158,14 +159,9 @@ footer {
     color: var(--main-link-color);
 }
 
-footer p {
-    border: 1px solid green;
-}
-
 footer ul {
     display: flex;
-    list-style: none;
-    border: 1px solid green;
+    list-style: none;    
 }
 
 footer ul li {
@@ -191,8 +187,9 @@ footer ul li {
     padding: 0 1.5rem;
 }
 
-.practice>.practice-text>h1 {
-    font-size: xx-large;
+.practice>.practice-text>h2 {
+    font-size: x-large;
+    font-weight:800;
     padding-bottom: 1.5rem;
 }
 
@@ -206,19 +203,18 @@ footer ul li {
     margin: 2rem 0;
 }
 
-
 /* Set up Events section */
 .events {
     display: grid;
     grid-template-rows: repeat(3, min-content);
-    border-left: 1px solid #d8d8d8;
+    border-left: 1px solid var(--color-mid-gray);
 }
 
 .events .events-block {
     display: grid;
     grid-template-columns: 0.35fr 0.65fr;
     align-items: center;
-    border-bottom: 3px solid #e7e7e7;
+    border-bottom: 3px solid var(--color-light-gray);
     padding: 1rem;
 }
 
@@ -227,7 +223,7 @@ footer ul li {
 }
 
 .events .events-block:last-child {
-    background-color: #d8d8d8;
+    background-color: var(--color-mid-gray);
 }
 
 .events img {
@@ -244,8 +240,7 @@ footer ul li {
 .events .events-text h3 {
     display: block;
     /* This will ensure that the h3 takes up its own line */
-    font-size: large;
-    border: 1px solid green;
+    font-size: medium;
 }
 
 .events .events-text p {
@@ -254,38 +249,172 @@ footer ul li {
     font-weight: lighter;
     padding: 0.5rem 0;
     line-height: 1.5rem;
-    border: 1px solid green;
 }
 
 .events .events-text a {
     display: block;
     font-size: small;
-    color: #3434c6;
-    text-decoration: none;
-    border: 1px solid green;
+    color: var(--color-link);
+    text-decoration: none;    
 }
-
 /* End of Events section */
 
-/* Hide nav-mobile */
+/* Set up Learning section */
+.learning {
+    background-color: var(--color-light-gray);
+    display: grid;
+    grid-column: full-start / full-end;
+    grid-template-rows: repeat(2, min-content);
+}
 
+.learning>h2 {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.learning-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    padding: 0 4.5rem 2rem 4.5rem; 
+}
+
+.learning-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--white);    
+}
+
+.learning-card-details {
+    padding: 1rem;
+}
+
+.learning-card>div>img {
+    width: 100%;
+    height: auto;
+}
+
+.learning-card>div>h3 {
+    font-size: medium;
+    padding-right: 1rem;
+}
+
+.learning-card>div>p:first-of-type {
+    font-size: small;
+    font-weight: lighter;
+    padding-top: 0.5rem;
+    color: var(--color-text-light);
+}
+
+.learning-card>div>p:last-of-type {
+    font-size: small;
+    font-weight: lighter;
+    padding-top: 0.5rem;
+    color: grey;
+    line-height: 1.2rem;
+}
+/* End of Learning section */
+
+/* Set up Thesis section */
+.thesis {
+    display: grid;
+    grid-column: full-start / full-end;
+    grid-template-rows: repeat(2, min-content);
+}
+
+.thesis>h2 {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.thesis .thesis-container {
+    display: grid;
+    grid-template-columns: 0.6fr 0.4fr;
+    gap: 1.5rem;
+    padding: 0 1.5rem;
+}
+
+.thesis .thesis-video {
+    display: flex;
+    flex-direction: column;
+}
+
+.thesis .thesis-video>video {
+    width: 100%;
+    height: auto;
+}
+
+.thesis .thesis-video .thesis-video-details {
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+.thesis .thesis-video .thesis-video-details>h3 {
+    font-size: medium;
+    padding-right: 1rem;
+}
+
+.thesis .thesis-video .thesis-video-details>p {
+    font-size: small;
+    font-weight: lighter;
+    padding-top: 0.5rem;
+    color: var(--color-text-light);
+    line-height: 1.2rem;
+}
+
+.thesis .thesis-container .thesis-card-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.thesis .thesis-card-container .thesis-card {
+    display: grid;
+    grid-template-columns: 0.35fr 0.65fr;
+    padding: 1rem;    
+}
+
+.thesis .thesis-card-container .thesis-card:first-child {
+    background-color: var(--color-light-gray);
+}
+
+.thesis .thesis-card-container .thesis-card>div:first-child>img {
+    width: 100%;
+    height: auto;
+}
+
+.thesis .thesis-card-container .thesis-card .thesis-card-details {
+    padding-left: 1rem;
+    align-content: center;
+}
+
+.thesis .thesis-card-container .thesis-card .thesis-card-details>h3 {
+    font-size: medium;
+    font-weight: bold;
+    line-height: 1.2rem;
+}
+
+.thesis .thesis-card-container .thesis-card .thesis-card-details>p {
+    font-size: small;
+    font-weight: lighter;
+    padding-top: 0.5rem;
+    color: var(--color-text-light);
+    line-height: 1.2rem;
+}
+/* End of Thesis section */
+
+/* Hide nav-mobile */
 #nav-mobile,
 .events-img-mobile {
     display: none;
 }
-
 /** ********************** **/
 /** End of Desktop Section **/
 
 
-/* TODO */
-
 /** Start of Mobile Section **/
 /** *********************** **/
-
 /* if the width of screen is 640px and below (aka 40rem x 16px) */
 @media screen and (max-width: 40rem) {
-
     /* hide the desktop navigation  */
     nav,
     .practice,
@@ -315,8 +444,7 @@ footer ul li {
         display: block;
         width: auto;
         height: auto;
-        padding: 2rem 1rem;
-        border: 3px solid blue;
+        padding: 2rem 1rem;        
     }
 
     header>div>h1 {
@@ -368,19 +496,67 @@ footer ul li {
         font-size: x-large;
     }
 
+    .learning {
+        background-color: var(--white);
+        border: 1px solid var(--color-light-gray);
+    }
+
+    .learning>h1{
+        padding-top: 2rem;
+        padding-bottom: 1rem;
+    }
+    
+    .learning .learning-container{
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;        
+        padding: 1rem 1rem 2rem ;                
+    }
+
+    .learning .learning-container .learning-card{
+        background-color: var(--color-light-gray);
+    }
+
+    .learning .learning-container .learning-card>div:first-child{
+        display: none;
+    }
+
+    .learning .learning-container .learning-card .learning-card-details>h2{
+        display: none;        
+    }
+
+    .learning .learning-container .learning-card .learning-card-details>p{
+        display: none;        
+    }
+
+    .learning .learning-container .learning-card .learning-card-details>h3{
+        font-size: large;
+        color: var(--main-link-color);
+        padding: 1rem 0 1.5rem 1rem ;
+    }
+
+    .thesis .thesis-container {
+        display: flex;
+        padding: 0;
+    }
+
+    .thesis .thesis-container .thesis-video .thesis-video-details{
+        display: none;
+    }
+
+    .thesis .thesis-container .thesis-card-container{
+        display: none;
+    }
+
     footer {
         font-size: small;
         padding: 1.5rem 0 1rem 0.5rem;
-        align-items:center;
-
+        align-items: center;
     }
 
     footer>p {
         padding: 0;
     }
-
-
 }
-
 /* *********************** */
 /** End of Mobile Section **/
